@@ -1,0 +1,17 @@
+{
+  "name": "ไรเดอร์ส่งพัสดุ",
+  "short_name": "ไรเดอร์",
+  "description": "เกม 3D ขี่มอเตอร์ไซค์ส่งพัสดุสไตล์บล็อก",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#8fd3ff",
+  "theme_color": "#1f9e94",
+  "lang": "th",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
